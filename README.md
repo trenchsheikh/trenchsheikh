@@ -27,14 +27,17 @@ One piece of that work is **PAIRS**, an assessment framework I’m developing. G
 **London · Youth AI Literacy**  
 I led youth engagement and recruitment for a pilot at Google, working alongside people from **Google DeepMind, BBC R&D and the University of Cambridge**. We had 50 places. Nearly 700 applications came in before the first 12 hours were up.
 
-For an **AI Urban Lab** workshop co-designed with Cambridge researchers, I developed a way to compare work before and after the session using teams’ prompts, code revisions and prototypes.
+<br clear="right">
+
+<img src="https://raw.githubusercontent.com/trenchsheikh/trenchsheikh/main/profile/ai-urban-lab.webp" align="right" width="31%" alt="AI Urban Lab group at London AI Campus">
+
+**AI Urban Lab · London AI Campus**  
+For a workshop co-designed with Cambridge researchers, I developed a way to compare work before and after the session using teams’ prompts, code revisions and prototypes.
 
 <br clear="right">
 
 **New York · AI Readiness Residency**  
 I led outreach and helped deliver a three-day creative residency with **Google, BBC R&D and Rhizome**, with sessions at Google and the New Museum. We received **145+ registrations for 50 places**. Moving from STEM challenges in London to creative projects in New York gave me a new research question. How much of the variety in what people make comes from the freedom we give them in the brief?
-
-<img src="https://raw.githubusercontent.com/trenchsheikh/sami-t-community/e27a6104325b02d65502fbceca6c3951dc5c2a7c/assets/camden-algorithm.webp" align="right" width="18%" alt="Behind the scenes in the control room for The Camden Algorithm">
 
 **Camden · The Camden Algorithm**  
 On the steering committee, I helped design an AI education event with Google, Havas and local organisations. **More than 240 young people** joined us at Google’s London HQ.
