@@ -22,10 +22,14 @@ One piece of that work is **PAIRS**, an assessment framework I’m developing. G
 
 ## London to New York
 
+<img src="https://raw.githubusercontent.com/trenchsheikh/trenchsheikh/main/profile/workshop.webp" align="right" width="31%" alt="Workshop participants working in teams during a presentation">
+
 **London · Youth AI Literacy**  
 I led youth engagement and recruitment for a pilot at Google, working alongside people from **Google DeepMind, BBC R&D and the University of Cambridge**. We had 50 places. Nearly 700 applications came in before the first 12 hours were up.
 
 For an **AI Urban Lab** workshop co-designed with Cambridge researchers, I developed a way to compare work before and after the session using teams’ prompts, code revisions and prototypes.
+
+<br clear="right">
 
 **New York · AI Readiness Residency**  
 I led outreach and helped deliver a three-day creative residency with **Google, BBC R&D and Rhizome**, with sessions at Google and the New Museum. We received **145+ registrations for 50 places**. Moving from STEM challenges in London to creative projects in New York gave me a new research question. How much of the variety in what people make comes from the freedom we give them in the brief?
@@ -34,6 +38,10 @@ I led outreach and helped deliver a three-day creative residency with **Google, 
 
 **Camden · The Camden Algorithm**  
 On the steering committee, I helped design an AI education event with Google, Havas and local organisations. **More than 240 young people** joined us at Google’s London HQ.
+
+<br clear="right">
+
+<img src="https://raw.githubusercontent.com/trenchsheikh/trenchsheikh/main/profile/ai-exchange.webp" align="right" width="28%" alt="Group photo outside The AI Exchange at Platform 37">
 
 **The AI Exchange**  
 I serve on the advisory board for [Google DeepMind’s public space at Platform 37](https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/platform-37-the-ai-exchange/). I bring a local and youth perspective to decisions about programming and community engagement.
