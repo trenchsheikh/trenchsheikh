@@ -63,6 +63,7 @@ My favourite comeback was at Superteam UK. Five prototypes broke. With three hou
 | [AutoPR](https://github.com/LeyansterFernandes/AutoPr) | At Machine Talents × Google, we used Gemini to turn a three-hour media reporting job into a draft in under five minutes. |
 | [ZORAK](https://github.com/limJhyeok/encode) | Our team built a live social feed with an AI assistant in 36 hours and placed third in the Zora track at Encode. |
 | [Quant](https://github.com/trenchsheikh/quantitative-trading-system-hack) | Built a trading system for MetaTrader 5. Finished top 30 of 440 at MoMQ. |
+| [AsterDex](https://github.com/trenchsheikh/asterdex-trading-bot) | Built a Telegram bot that handled **$1M+ in trading volume**. |
 
 ---
 
