@@ -1,43 +1,57 @@
-<a href="https://fhilo.io"><img width="100%" src="https://raw.githubusercontent.com/trenchsheikh/trenchsheikh/980d71d0ad89ca45d966eb528441b8c6d4a7655c/profile/fhilo.svg" alt="Sami Tahir · Founder of Fhilo · London. My ASCII sidekick asks, “Cool answer. Got a source?”"></a>
+# Sami Tahir
+
+**Founder of [Fhilo](https://fhilo.io) · AI literacy & readiness · King’s Cross, London**
+
+[Portfolio](https://www.samitahir.space) &nbsp; / &nbsp; [Research](https://fhilo.io/research) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/samitahir1/) &nbsp; / &nbsp; [TikTok](https://www.tiktok.com/@sxmi.ai) &nbsp; / &nbsp; [Email](mailto:sami@fhilo.io)
+
+<img src="https://raw.githubusercontent.com/trenchsheikh/sami-t-community/e27a6104325b02d65502fbceca6c3951dc5c2a7c/assets/ai-literacy.webp" width="100%" alt="Students and volunteers at the London youth AI literacy pilot at Google">
+<sub>Youth AI Literacy, London · 50 students and more than 50 Google volunteers at Google’s London HQ.</sub>
+
+I’m from King’s Cross. I’ve helped bring hundreds of young people through the doors of Google’s London HQ, in my own neighbourhood. I’ve also spent enough nights at hackathons to know that a very impressive demo can fall apart the second somebody else touches the keyboard.
+
+Both experiences bring me back to the same question. **When the workshop ends and the person helping you goes home, what can you build on your own?**
+
+## Now · Fhilo
+
+I’m building [Fhilo](https://github.com/Fhilo-ai) to help people find a place to start with AI, people to build with and a way to tell whether they’re getting better. I write about [AI literacy and fluency](https://fhilo.io/ai-literacy-fluency), build tools live and run practical workshops.
+
+One piece of that work is **PAIRS**, an assessment framework I’m developing. Give two teams the same brief and you might get two equally polished demos. I want to see the prompts they threw away, the mistakes they spotted and the decisions they can defend.
+
+## London to New York
+
+**London · Youth AI Literacy**  
+I led youth engagement and recruitment for a pilot at Google, working alongside people from **Google DeepMind, BBC R&D and the University of Cambridge**. We had 50 places. Nearly 700 applications came in before the first 12 hours were up.
+
+For an **AI Urban Lab** workshop co-designed with Cambridge researchers, I developed a way to compare work before and after the session using teams’ prompts, code revisions and prototypes.
 
 <p align="center">
-  <a href="https://fhilo.io"><strong>fhilo.io</strong></a> &nbsp; / &nbsp;
-  <a href="https://fhilo.io/research">Research</a> &nbsp; / &nbsp;
-  <a href="https://github.com/Fhilo-ai">Fhilo on GitHub</a> &nbsp; / &nbsp;
-  <a href="mailto:sami@fhilo.io">Email me</a>
+<img src="https://raw.githubusercontent.com/trenchsheikh/sami-t-community/e27a6104325b02d65502fbceca6c3951dc5c2a7c/nyc-cohort.jpeg" width="62%" alt="Participants and organisers of the New York AI readiness residency"> <img src="https://raw.githubusercontent.com/trenchsheikh/sami-t-community/e27a6104325b02d65502fbceca6c3951dc5c2a7c/assets/camden-algorithm.webp" width="35%" alt="Behind the scenes in the control room for The Camden Algorithm">
 </p>
 
-### Hey, I’m Sami 👋
+<sub>Left · New York residency cohort &nbsp; / &nbsp; Right · Behind the scenes at The Camden Algorithm in London</sub>
 
-I’m building [Fhilo](https://fhilo.io) around a question I keep coming back to. **When AI gets better, how do we know we’re getting better too?**
+**New York · AI Readiness Residency**  
+I led outreach and helped deliver a three-day creative residency with **Google, BBC R&D and Rhizome**, with sessions at Google and the New Museum. We received **145+ registrations for 50 places**. Moving from STEM challenges in London to creative projects in New York gave me a new research question. How much of the variety in what people make comes from the freedom we give them in the brief?
 
-I build tools live, run hands-on workshops and study how people use AI to solve problems. My favourite part is the moment someone pushes back on a perfectly convincing answer and can explain exactly why it’s wrong.
+**Camden · The Camden Algorithm**  
+On the steering committee, I helped design an AI education event with Google, Havas and local organisations. **More than 240 young people** joined us at Google’s London HQ.
 
-### What I work on at Fhilo
+**King’s Cross · The AI Exchange**  
+I serve on the advisory board for [Google DeepMind’s public space at Platform 37](https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/platform-37-the-ai-exchange/). I bring a local and youth perspective to decisions about programming and community engagement.
 
-- **AI literacy** · I help people spot when an answer needs checking and how to trace a claim back to its source.
-- **AI fluency** · I build alongside people and share the messy bits, from the first prompt to the tests that catch a bad answer.
-- **AI readiness** · I’m exploring what people can do on their own after a workshop, especially when the next problem looks nothing like the one we practised.
+## 50+ hackathons and a few favourite builds
 
-### A quick test for your inner sceptic
+<img src="https://raw.githubusercontent.com/trenchsheikh/sami-t-community/e27a6104325b02d65502fbceca6c3951dc5c2a7c/assets/hackathon-stage.webp" width="49%" alt="Presenting a project on stage at a hackathon"> <img src="https://raw.githubusercontent.com/trenchsheikh/sami-t-community/e27a6104325b02d65502fbceca6c3951dc5c2a7c/assets/hackathon-finish.webp" width="49%" alt="Celebrating at the end of a London hackathon">
 
-Imagine you ask an AI to summarise feedback from a workshop. It writes, *“Everyone who attended feels ready to use AI at work.”*
+My favourite comeback was at Superteam UK. Five prototypes broke. With three hours left, I started again, built **TrenchTrail** solo and took the top prize.
 
-The notes say 20 people attended, 8 answered the survey and all 8 said yes. Would you publish that sentence?
-
-<details>
-<summary><strong>See my edit</strong></summary>
-
-> All 8 people who answered the survey said they felt ready to use AI at work. We didn’t hear from the other 12 attendees.
-
-I’d also want to see them tackle a new task. Feeling ready and being able to do the work are two different things. That gap is what I’m researching at Fhilo.
-
-</details>
-
-### Building something with AI?
-
-[Join the Fhilo WhatsApp community](https://chat.whatsapp.com/E1cnNCpyljW5hvbANsQMaD) and show me what you’re working on. Bonus points if you bring a bug that made you question reality.
+| Build | What happened |
+| --- | --- |
+| [Fhilo Agent](https://github.com/trenchsheikh/fhilo-agent) | Built a WhatsApp assistant for our community to find events, book workshops and connect with other builders. |
+| [AutoPR](https://github.com/LeyansterFernandes/AutoPr) | At Machine Talents × Google, we used Gemini to turn a three-hour media reporting job into a draft in under five minutes. |
+| [ZORAK](https://github.com/limJhyeok/encode) | Our team built a live social feed with an AI assistant in 36 hours and placed third in the Zora track at Encode. |
+| [AliveCheck](https://github.com/trenchsheikh/alivecheck) | Built a one-tap safety check-in that works offline and syncs when a connection returns. |
 
 ---
 
-[GitHub activity](https://github.com/trenchsheikh?tab=overview#js-contribution-activity) · [Public repositories](https://github.com/trenchsheikh?tab=repositories) · [Followers](https://github.com/trenchsheikh?tab=followers)
+**What are you building?** [Join the Fhilo WhatsApp community](https://chat.whatsapp.com/E1cnNCpyljW5hvbANsQMaD) and show us the work in progress. If you’re designing an AI programme for your school, university or team, [let’s talk](mailto:sami@fhilo.io).
