@@ -48,10 +48,10 @@ My favourite comeback was at Superteam UK. Five prototypes broke. With three hou
 
 | Build | What happened |
 | --- | --- |
-| [Fhilo Agent](https://github.com/trenchsheikh/fhilo-agent) | Built a WhatsApp assistant for our community to find events, book workshops and connect with other builders. |
+| [Bubble](https://github.com/trenchsheikh/popthebubble-hackathon) | Turned menu photos into QR menus that answer diners’ questions. |
 | [AutoPR](https://github.com/LeyansterFernandes/AutoPr) | At Machine Talents × Google, we used Gemini to turn a three-hour media reporting job into a draft in under five minutes. |
 | [ZORAK](https://github.com/limJhyeok/encode) | Our team built a live social feed with an AI assistant in 36 hours and placed third in the Zora track at Encode. |
-| [AliveCheck](https://github.com/trenchsheikh/alivecheck) | Built a one-tap safety check-in that works offline and syncs when a connection returns. |
+| [Quant](https://github.com/trenchsheikh/quantitative-trading-system-hack) | Built a trading system for MetaTrader 5. Finished top 30 of 440 at MoMQ. |
 
 ---
 
