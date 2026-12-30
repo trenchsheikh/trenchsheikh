@@ -1,13 +1,16 @@
 # Sami Tahir
 
-**Founder of [Fhilo](https://fhilo.io) · AI literacy & readiness · King’s Cross, London**
+**Founder of [Fhilo](https://fhilo.io) · AI literacy & readiness · London**
 
 [Portfolio](https://www.samitahir.space) &nbsp; / &nbsp; [Research](https://fhilo.io/research) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/samitahir1/) &nbsp; / &nbsp; [TikTok](https://www.tiktok.com/@sxmi.ai) &nbsp; / &nbsp; [Email](mailto:sami@fhilo.io)
 
-<img src="https://raw.githubusercontent.com/trenchsheikh/sami-t-community/e27a6104325b02d65502fbceca6c3951dc5c2a7c/assets/ai-literacy.webp" width="100%" alt="Students and volunteers at the London youth AI literacy pilot at Google">
-<sub>Youth AI Literacy, London · 50 students and more than 50 Google volunteers at Google’s London HQ.</sub>
+<p align="center">
+<img src="https://raw.githubusercontent.com/trenchsheikh/sami-t-community/e27a6104325b02d65502fbceca6c3951dc5c2a7c/assets/ai-literacy.webp" width="52%" alt="Students and volunteers at the London youth AI literacy pilot at Google"> <img src="https://raw.githubusercontent.com/trenchsheikh/sami-t-community/e27a6104325b02d65502fbceca6c3951dc5c2a7c/nyc-cohort.jpeg" width="39%" alt="Participants and organisers of the New York AI readiness residency">
+<br>
+<sub>London · Youth AI Literacy &nbsp; / &nbsp; New York · AI Readiness Residency</sub>
+</p>
 
-I’m from King’s Cross. I’ve helped bring hundreds of young people through the doors of Google’s London HQ, in my own neighbourhood. I’ve also spent enough nights at hackathons to know that a very impressive demo can fall apart the second somebody else touches the keyboard.
+I’ve helped bring hundreds of young people through the doors of Google’s London HQ. I’ve also spent enough nights at hackathons to know that a very impressive demo can fall apart the second somebody else touches the keyboard.
 
 Both experiences bring me back to the same question. **When the workshop ends and the person helping you goes home, what can you build on your own?**
 
@@ -24,20 +27,18 @@ I led youth engagement and recruitment for a pilot at Google, working alongside 
 
 For an **AI Urban Lab** workshop co-designed with Cambridge researchers, I developed a way to compare work before and after the session using teams’ prompts, code revisions and prototypes.
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/trenchsheikh/sami-t-community/e27a6104325b02d65502fbceca6c3951dc5c2a7c/nyc-cohort.jpeg" width="62%" alt="Participants and organisers of the New York AI readiness residency"> <img src="https://raw.githubusercontent.com/trenchsheikh/sami-t-community/e27a6104325b02d65502fbceca6c3951dc5c2a7c/assets/camden-algorithm.webp" width="35%" alt="Behind the scenes in the control room for The Camden Algorithm">
-</p>
-
-<sub>Left · New York residency cohort &nbsp; / &nbsp; Right · Behind the scenes at The Camden Algorithm in London</sub>
-
 **New York · AI Readiness Residency**  
 I led outreach and helped deliver a three-day creative residency with **Google, BBC R&D and Rhizome**, with sessions at Google and the New Museum. We received **145+ registrations for 50 places**. Moving from STEM challenges in London to creative projects in New York gave me a new research question. How much of the variety in what people make comes from the freedom we give them in the brief?
+
+<img src="https://raw.githubusercontent.com/trenchsheikh/sami-t-community/e27a6104325b02d65502fbceca6c3951dc5c2a7c/assets/camden-algorithm.webp" align="right" width="18%" alt="Behind the scenes in the control room for The Camden Algorithm">
 
 **Camden · The Camden Algorithm**  
 On the steering committee, I helped design an AI education event with Google, Havas and local organisations. **More than 240 young people** joined us at Google’s London HQ.
 
-**King’s Cross · The AI Exchange**  
+**The AI Exchange**  
 I serve on the advisory board for [Google DeepMind’s public space at Platform 37](https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/platform-37-the-ai-exchange/). I bring a local and youth perspective to decisions about programming and community engagement.
+
+<br clear="right">
 
 ## 50+ hackathons and a few favourite builds
 
